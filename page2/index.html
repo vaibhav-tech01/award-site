@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <meta name="description" content="スロパチアワード2025 - 全国優良パチンコホールをエリア別に発表">
+  <meta property="og:title" content="スロパチアワード2025">
+  <meta property="og:image" content="../assets/images/slopachi_logo.png">
+  <title>スロパチアワード 2025 | 全国優良ホール</title>
+  <link rel="stylesheet" href="../assets/css/common.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner container">
+    <a href="#" class="header-logo-link">
+      <img src="../assets/images/slopachi_logo.png" alt="スロパチアワード 2025" class="header-logo-img">
+    </a>
+    <nav class="header-nav" id="headerNav">
+      <a href="#about">アワードとは</a>
+      <a href="#areas">エリア別</a>
+      <a href="#halls">受賞ホール</a>
+      <a href="#survey">アンケート</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="メニュー">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="mobile-nav" id="mobileNav">
+    <a href="#about" onclick="closeNav()">アワードとは</a>
+    <a href="#areas" onclick="closeNav()">エリア別</a>
+    <a href="#halls" onclick="closeNav()">受賞ホール</a>
+    <a href="#survey" onclick="closeNav()">アンケート</a>
+  </nav>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <!-- Stage spotlight background -->
+  <div class="hero-bg" style="background-image:url('../assets/images/bg_stage.jpeg')"></div>
+  <div class="hero-overlay"></div>
+
+  <!-- Gold frames decorative background -->
+  <div class="hero-frames-deco" style="background-image:url('../assets/images/gold_frames.jpg')"></div>
+
+  <div class="hero-content container">
+    <!-- Slopachi main logo -->
+    <img src="../assets/images/slopachi_logo.png" alt="スロパチアワード 2025" class="hero-logo fade-in">
+    <h2 class="hero-catch fade-in">スロパチステーションおすすめの<br>パチンコホールをピックアップ！</h2>
+
+    <div class="hero-stats-row fade-in">
+      <div class="hstat">
+        <span class="hstat-n" data-target="6400">0</span><span class="hstat-plus">+</span>
+        <span class="hstat-l">全国ホール数</span>
+      </div>
+      <div class="hstat-sep"></div>
+      <div class="hstat">
+        <span class="hstat-n" data-target="9">0</span>
+        <span class="hstat-l">対象エリア</span>
+      </div>
+      <div class="hstat-sep"></div>
+      <div class="hstat">
+        <span class="hstat-n" data-target="45">0</span>
+        <span class="hstat-l">受賞ホール</span>
+      </div>
+    </div>
+
+    <a href="#areas" class="btn-gold hero-cta fade-in">エリア別に見る</a>
+
+    <div class="social-icons fade-in">
+      <a href="#" aria-label="Twitter"><img src="../assets/images/iconTwitter.png" alt="Twitter"></a>
+      <a href="#" aria-label="Facebook"><img src="../assets/images/iconFacebook.png" alt="Facebook"></a>
+      <a href="#" aria-label="LINE"><img src="../assets/images/iconLine.png" alt="LINE"></a>
+    </div>
+  </div>
+
+  <a href="#about" class="hero-scroll">
+    <span class="scroll-arrow"></span>
+    <span class="scroll-label">SCROLL</span>
+  </a>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="about-section" id="about">
+  <!-- slopachi bg texture -->
+  <div class="about-bg-texture" style="background-image:url('../assets/images/slopachi_bg.png')"></div>
+  <div class="container">
+    <div class="about-box fade-in">
+      <img src="../assets/images/slopachi_logo.png" alt="" class="about-logo-sm">
+      <h2 class="about-title">スロパチアワードとは</h2>
+      <div class="orn-divider"><span>✦</span></div>
+      <p class="about-text">
+        全国 6,400 を超えるパチンコホールから<br>
+        スロパチ独自のデータをもとにオススメの店舗をピックアップ！<br><br>
+        スロパチスタッフはもちろんユーザーからの声も参考にしているぞ！<br>
+        今後のホール選びの際はスロパチアワードを是非見てほしい！
+      </p>
+      <div class="criteria-grid">
+        <div class="criteria-card">
+          <div class="cc-icon">📊</div>
+          <h3 class="cc-title">独自データ分析</h3>
+          <p class="cc-desc">スロパチ独自の指標で設定状況・稼働率・サービス品質を定量評価</p>
+        </div>
+        <div class="criteria-card">
+          <div class="cc-icon">💬</div>
+          <h3 class="cc-title">ユーザーの声</h3>
+          <p class="cc-desc">実際に通うユーザーからの生の声をアワード評価に反映</p>
+        </div>
+        <div class="criteria-card">
+          <div class="cc-icon">🔍</div>
+          <h3 class="cc-title">スタッフ現地調査</h3>
+          <p class="cc-desc">スロパチスタッフが実際に足を運んだ現地調査レポートを参考</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== AREA SECTION ===== -->
+<section class="area-section" id="areas">
+  <div class="area-bg" style="background-image:url('../assets/images/gold_frames.jpg')"></div>
+  <div class="area-overlay"></div>
+  <div class="container">
+    <div class="section-head fade-in">
+      <p class="sec-eyebrow">BY AREA</p>
+      <h2 class="sec-title gold-text">エリア別優良店</h2>
+      <p class="sec-sub">ホール選びはこちらから！！</p>
+      <div class="orn-divider"><span>★</span></div>
+    </div>
+
+    <div class="area-grid fade-in">
+      <a href="#hokkaido" class="area-card">
+        <div class="area-card-crown">👑</div>
+        <h3 class="area-name">北海道・東北</h3>
+        <p class="area-count"><span>5</span> 店受賞</p>
+        <span class="area-btn">店舗情報 ▶</span>
+      </a>
+      <a href="#kita-kanto" class="area-card">
+        <div class="area-card-crown">👑</div>
+        <h3 class="area-name">北関東</h3>
+        <p class="area-count"><span>5</span> 店受賞</p>
+        <span class="area-btn">店舗情報 ▶</span>
+      </a>
+      <a href="#minami-kanto" class="area-card">
+        <div class="area-card-crown">👑</div>
+        <h3 class="area-name">南関東</h3>
+        <p class="area-count"><span>5</span> 店受賞</p>
+        <span class="area-btn">店舗情報 ▶</span>
+      </a>
+      <a href="#tokyo" class="area-card area-card--featured">
+        <div class="area-card-crown">👑</div>
+        <h3 class="area-name">東京</h3>
+        <p class="area-count"><span>5</span> 店受賞</p>
+        <span class="area-btn">店舗情報 ▶</span>
+      </a>
+      <a href="#hokushinetsu" class="area-card">
+        <div class="area-card-crown">👑</div>
+        <h3 class="area-name">北信越</h3>
+        <p class="area-count"><span>5</span> 店受賞</p>
+        <span class="area-btn">店舗情報 ▶</span>
+      </a>
+      <a href="#tokai" class="area-card">
+        <div class="area-card-crown">👑</div>
+        <h3 class="area-name">東海</h3>
+        <p class="area-count"><span>5</span> 店受賞</p>
+        <span class="area-btn">店舗情報 ▶</span>
+      </a>
+      <a href="#kansai" class="area-card area-card--featured">
+        <div class="area-card-crown">👑</div>
+        <h3 class="area-name">関西</h3>
+        <p class="area-count"><span>5</span> 店受賞</p>
+        <span class="area-btn">店舗情報 ▶</span>
+      </a>
+      <a href="#chugoku" class="area-card">
+        <div class="area-card-crown">👑</div>
+        <h3 class="area-name">中国・四国</h3>
+        <p class="area-count"><span>5</span> 店受賞</p>
+        <span class="area-btn">店舗情報 ▶</span>
+      </a>
+      <a href="#kyushu" class="area-card">
+        <div class="area-card-crown">👑</div>
+        <h3 class="area-name">九州・沖縄</h3>
+        <p class="area-count"><span>5</span> 店受賞</p>
+        <span class="area-btn">店舗情報 ▶</span>
+      </a>
+    </div>
+
+    <div class="area-all-btn fade-in">
+      <a href="#" class="btn-gold">全国の優良店を見る</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HALL CARDS - Full design reference style ===== -->
+<section class="halls-section" id="halls">
+  <div class="halls-bg" style="background-image:url('../assets/images/bg_curtain.jpeg')"></div>
+  <div class="halls-overlay"></div>
+  <div class="container">
+    <div class="section-head fade-in">
+      <p class="sec-eyebrow">CERTIFIED HALLS</p>
+      <h2 class="sec-title gold-text">認定ホール 紹介</h2>
+      <p class="sec-sub">ハカセが自信を持って推薦する優良ホール</p>
+      <div class="orn-divider"><span>★</span></div>
+    </div>
+
+    <!-- Reference image style hall cards grid (like design_reference.jpg / hakase_halls.jpg) -->
+    <div class="hall-showcase fade-in">
+      <img src="../assets/images/hakase_halls.jpg" alt="ハカセさんぽ 認定ホール" class="hall-showcase-img">
+    </div>
+
+    <!-- Hall cards in gold-frame style -->
+    <div class="hall-cards-grid fade-in" id="tokyo">
+      <div class="hall-card hall-card--grand">
+        <div class="hall-cert-badge">
+          <span class="cert-text">認定</span>
+        </div>
+        <div class="hall-photo-area">
+          <!-- Use acrylic/award image as hall photo placeholder -->
+          <img src="../assets/images/acrylic_award.jpg" alt="グランド受賞ホール" class="hall-photo">
+          <div class="hall-photo-overlay">
+            <span class="hall-grand-ribbon">GRAND AWARD 🏆</span>
+          </div>
+        </div>
+        <div class="hall-name-bar">
+          <h3 class="hall-name">マルハン 新宿歌舞伎町店</h3>
+          <p class="hall-area">📍 東京都新宿区</p>
+        </div>
+        <div class="hall-card-info">
+          <div class="hall-ratings">
+            <div class="hrating">
+              <span class="hrating-l">設定状況</span>
+              <div class="hrating-bar"><div class="hrating-fill" style="--w:95%"></div></div>
+              <span class="hrating-v">9.5</span>
+            </div>
+            <div class="hrating">
+              <span class="hrating-l">サービス</span>
+              <div class="hrating-bar"><div class="hrating-fill" style="--w:90%"></div></div>
+              <span class="hrating-v">9.0</span>
+            </div>
+          </div>
+          <p class="hall-comment">都内屈指の設定状況を誇るフラッグシップ店。週末の設定6確率は業界トップレベルで、ユーザーからの信頼も厚い名店。</p>
+        </div>
+        <a href="#" class="hall-info-btn">店舗情報 ▶</a>
+      </div>
+
+      <div class="hall-card">
+        <div class="hall-cert-badge">
+          <span class="cert-text">認定</span>
+        </div>
+        <div class="hall-photo-area">
+          <img src="../assets/images/bg_dark_award.jpeg" alt="ガイア池袋店" class="hall-photo">
+        </div>
+        <div class="hall-name-bar">
+          <h3 class="hall-name">ガイア 池袋店</h3>
+          <p class="hall-area">📍 東京都豊島区</p>
+        </div>
+        <div class="hall-card-info">
+          <div class="hall-ratings">
+            <div class="hrating">
+              <span class="hrating-l">設定状況</span>
+              <div class="hrating-bar"><div class="hrating-fill" style="--w:85%"></div></div>
+              <span class="hrating-v">8.5</span>
+            </div>
+            <div class="hrating">
+              <span class="hrating-l">サービス</span>
+              <div class="hrating-bar"><div class="hrating-fill" style="--w:82%"></div></div>
+              <span class="hrating-v">8.2</span>
+            </div>
+          </div>
+          <p class="hall-comment">池袋エリアを代表する大型店舗。スロットコーナーの充実度は都内随一。イベント日の設定状況は圧巻です。</p>
+        </div>
+        <a href="#" class="hall-info-btn">店舗情報 ▶</a>
+      </div>
+
+      <div class="hall-card">
+        <div class="hall-cert-badge">
+          <span class="cert-text">認定</span>
+        </div>
+        <div class="hall-photo-area">
+          <img src="../assets/images/bg_stage.jpeg" alt="楽園赤羽店" class="hall-photo">
+        </div>
+        <div class="hall-name-bar">
+          <h3 class="hall-name">楽園 赤羽店</h3>
+          <p class="hall-area">📍 東京都北区</p>
+        </div>
+        <div class="hall-card-info">
+          <div class="hall-ratings">
+            <div class="hrating">
+              <span class="hrating-l">設定状況</span>
+              <div class="hrating-bar"><div class="hrating-fill" style="--w:80%"></div></div>
+              <span class="hrating-v">8.0</span>
+            </div>
+            <div class="hrating">
+              <span class="hrating-l">サービス</span>
+              <div class="hrating-bar"><div class="hrating-fill" style="--w:90%"></div></div>
+              <span class="hrating-v">9.0</span>
+            </div>
+          </div>
+          <p class="hall-comment">赤羽の老舗ホールとして地元ユーザーから絶大な支持。清潔感とスタッフの対応の良さが特に高評価。</p>
+        </div>
+        <a href="#" class="hall-info-btn">店舗情報 ▶</a>
+      </div>
+
+      <div class="hall-card">
+        <div class="hall-cert-badge"><span class="cert-text">認定</span></div>
+        <div class="hall-photo-area">
+          <img src="../assets/images/gold_wreath.jpg" alt="ホール" class="hall-photo">
+        </div>
+        <div class="hall-name-bar">
+          <h3 class="hall-name">マルハン 渋谷道玄坂店</h3>
+          <p class="hall-area">📍 東京都渋谷区</p>
+        </div>
+        <div class="hall-card-info">
+          <div class="hall-ratings">
+            <div class="hrating">
+              <span class="hrating-l">設定状況</span>
+              <div class="hrating-bar"><div class="hrating-fill" style="--w:88%"></div></div>
+              <span class="hrating-v">8.8</span>
+            </div>
+            <div class="hrating">
+              <span class="hrating-l">サービス</span>
+              <div class="hrating-bar"><div class="hrating-fill" style="--w:85%"></div></div>
+              <span class="hrating-v">8.5</span>
+            </div>
+          </div>
+          <p class="hall-comment">渋谷随一の大型パチンコ店。設定状況・店舗の清潔感ともに高水準を維持し続ける優良店。</p>
+        </div>
+        <a href="#" class="hall-info-btn">店舗情報 ▶</a>
+      </div>
+
+      <div class="hall-card">
+        <div class="hall-cert-badge"><span class="cert-text">認定</span></div>
+        <div class="hall-photo-area">
+          <img src="../assets/images/gold_frames.jpg" alt="ホール" class="hall-photo">
+        </div>
+        <div class="hall-name-bar">
+          <h3 class="hall-name">777 秋葉原店</h3>
+          <p class="hall-area">📍 東京都千代田区</p>
+        </div>
+        <div class="hall-card-info">
+          <div class="hall-ratings">
+            <div class="hrating">
+              <span class="hrating-l">設定状況</span>
+              <div class="hrating-bar"><div class="hrating-fill" style="--w:83%"></div></div>
+              <span class="hrating-v">8.3</span>
+            </div>
+            <div class="hrating">
+              <span class="hrating-l">サービス</span>
+              <div class="hrating-bar"><div class="hrating-fill" style="--w:87%"></div></div>
+              <span class="hrating-v">8.7</span>
+            </div>
+          </div>
+          <p class="hall-comment">秋葉原エリアで安定した人気を誇るホール。スロットに特化した台構成でリピーターが多い優良店。</p>
+        </div>
+        <a href="#" class="hall-info-btn">店舗情報 ▶</a>
+      </div>
+
+      <div class="hall-card">
+        <div class="hall-cert-badge"><span class="cert-text">認定</span></div>
+        <div class="hall-photo-area">
+          <img src="../assets/images/bg_curtain.jpeg" alt="ホール" class="hall-photo">
+        </div>
+        <div class="hall-name-bar">
+          <h3 class="hall-name">D'station 上野店</h3>
+          <p class="hall-area">📍 東京都台東区</p>
+        </div>
+        <div class="hall-card-info">
+          <div class="hall-ratings">
+            <div class="hrating">
+              <span class="hrating-l">設定状況</span>
+              <div class="hrating-bar"><div class="hrating-fill" style="--w:78%"></div></div>
+              <span class="hrating-v">7.8</span>
+            </div>
+            <div class="hrating">
+              <span class="hrating-l">サービス</span>
+              <div class="hrating-bar"><div class="hrating-fill" style="--w:88%"></div></div>
+              <span class="hrating-v">8.8</span>
+            </div>
+          </div>
+          <p class="hall-comment">上野エリアで圧倒的なサービス評価を得るホール。スタッフの対応とホール環境が特に好評。</p>
+        </div>
+        <a href="#" class="hall-info-btn">店舗情報 ▶</a>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:2.5rem;" class="fade-in">
+      <a href="#" class="btn-gold">全国の優良店を見る</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SURVEY CTA ===== -->
+<section class="survey-section" id="survey">
+  <div class="container">
+    <div class="survey-box fade-in">
+      <img src="../assets/images/slopachi_logo.png" alt="" class="survey-logo">
+      <h2 class="survey-title gold-text">ユーザーアンケート</h2>
+      <div class="orn-divider"><span>✦</span></div>
+      <p class="survey-desc">
+        あなたのお気に入りのホールを教えてください！<br>
+        皆さまの声が次回のスロパチアワードに反映されます。
+      </p>
+      <a href="https://forms.gle/RfW878PUaXU6qPRBA" class="btn-gold" target="_blank">アンケートに答える</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <img src="../assets/images/slopachi_logo.png" alt="スロパチアワード" class="footer-logo-img">
+  <div class="social-icons" style="margin:.75rem 0 1rem;">
+    <a href="#"><img src="../assets/images/iconTwitter.png" alt="Twitter"></a>
+    <a href="#"><img src="../assets/images/iconFacebook.png" alt="Facebook"></a>
+    <a href="#"><img src="../assets/images/iconLine.png" alt="LINE"></a>
+  </div>
+  <p>スロパチアワードは独自の評価基準に基づきホール様を選定しております。</p>
+  <p>当サイトに出玉を想起させる内容は一切含んでおりません。</p>
+  <p style="margin-top:.75rem">
+    <a href="#">プライバシーポリシー</a> ／
+    <a href="#">スロパチステーション</a>
+  </p>
+  <p style="margin-top:.75rem"><a href="../page1/index.html">→ 機種アワード部門はこちら</a></p>
+  <p style="margin-top:1rem">Copyright 2025 <a href="#">株式会社ZIZAI</a> - <a href="#">スロパチステーション</a></p>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

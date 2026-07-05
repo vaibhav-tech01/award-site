@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Award Site 2025 - Top</title>
+  <link rel="stylesheet" href="assets/css/common.css">
+  <style>
+    body{display:flex;align-items:center;justify-content:center;min-height:100vh;background:radial-gradient(ellipse at 50% 30%,#1a0808 0%,#0a0202 100%);}
+    .top{text-align:center;padding:2rem 1rem;}
+    .top-title{font-family:'Oswald',sans-serif;font-size:clamp(1.5rem,6vw,3rem);font-weight:700;letter-spacing:.15em;margin-bottom:.5rem;}
+    .top-sub{color:var(--text-muted);font-size:.85rem;margin-bottom:3rem;}
+    .links{display:flex;gap:2rem;justify-content:center;flex-wrap:wrap;}
+    .link-card{
+      display:flex;flex-direction:column;align-items:center;gap:1rem;
+      padding:2.5rem 2.5rem;
+      background:rgba(20,5,5,.8);
+      border:1px solid rgba(212,168,64,.35);
+      border-radius:10px;transition:all .3s;max-width:280px;
+    }
+    .link-card:hover{transform:translateY(-6px);box-shadow:0 16px 48px rgba(212,168,64,.15);border-color:var(--gold);}
+    .link-card img{width:160px;height:auto;filter:drop-shadow(0 2px 10px rgba(212,168,64,.35));}
+    .link-card-label{font-size:.8rem;color:var(--text-muted);letter-spacing:.05em;}
+  </style>
+</head>
+<body>
+<div class="top">
+  <div class="top-title shimmer">AWARD 2025</div>
+  <p class="top-sub">パチンコ＆パチスロ アワードサイト — 2つのページ</p>
+  <div class="links">
+    <a href="page1/index.html" class="link-card">
+      <img src="assets/images/mainlogo.png" alt="機種アワード">
+      <div class="btn-gold" style="font-size:.85rem;padding:.6rem 1.8rem;">機種アワード →</div>
+      <span class="link-card-label">パチンコ・パチスロ部門</span>
+    </a>
+    <a href="page2/index.html" class="link-card">
+      <img src="assets/images/slopachi_logo.png" alt="ホールアワード">
+      <div class="btn-gold" style="font-size:.85rem;padding:.6rem 1.8rem;">ホールアワード →</div>
+      <span class="link-card-label">全国優良ホール部門</span>
+    </a>
+  </div>
+</div>
+</body>
+</html>
